@@ -63,7 +63,7 @@ if st.button("Predict Marks"):
 
     input_data = pd.DataFrame(
         {
-            "Hours":[hours]
+            "Input":[hours]
         }
     )
 
